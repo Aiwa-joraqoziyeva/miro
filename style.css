@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    /* text-decoration: none; */
+    list-style: none;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    /* border: 3px solid red; */
+    margin-top: 15px;
+    width: 1200px;
+    height: 90px;
+    gap: 15px;
+}
+.navbar-link img{
+    padding: 40px;
+}
+.nav-link{
+    padding: 28px;
+    color: #050038;
+    font-size: 16px; 
+    text-decoration: none;
+    line-height: 24px;
+    align-items: center;
+}
+.yangiliklar{
+    display: flex;
+    margin-top: 64px;
+    /* border: 3px solid red; */
+    width: 1200px;
+    margin: 0 auto;
+}
+.yangilik{
+    margin-top: 40px ;
+}
+.yangilik h2{
+    margin-left:40px;
+    font-size: 48px;
+    line-height: 56px;
+}
+.yangilik p{
+    margin-left:40px;
+    font-size: 18px;
+    line-height: 24px;
+    padding-top:24px;
+}
+.yangilik button{
+    margin-top: 10px;
+    /* border: 3px solid red; */
+    width: 400px;
+    height: 50px;
+    border-radius: 32px;
+    font-size: 18px;
+    line-height: 24px;
+    margin-left:40px ;
+    color:#efe2e2;
+    background-color: #4262FF;
+
+}
+.yangilik-2{
+    margin-top: 40px;
+    padding: 50px;
+
+
+}
+ .yangiliklar  a {
+    margin-top: 10px;
+    /* border: 3px solid red; */
+    width: 133px;
+    padding: 50px;
+    height:5px;
+    font-size: 23px;
+    line-height: 24px;
+    margin-left:40px ;
+    color:#4262FF;
+    padding: 40px;
+
+}
+.yangilik-2 h2{
+    font-size: 42px;
+    line-height: 56px;
+    color: #050038;
+}
+.yangilik-2 p{
+    font-size: 18px;
+    line-height: 24px;
+   color: #050038 68%;
+}
+
+
+.texts{
+    width: 1200px;
+    margin: 0 auto;
+    height:584px;
+    border-radius: 16px;
+    /* border: 3px solid green; */
+    background-color: #050038;
+}
+.texts h2{
+    font-size: 50px;
+    line-height: 56px;
+    padding-top: 190px;
+    padding-left:190px ;
+    color: #fff;
+}
+.texts p{
+    color: #efe2e2;
+    font-size:18px;
+    line-height: 24px;
+    padding-top: 20px;
+    padding-left:350px;
+}
+.texts h6{
+    color: #efe2e2;
+    font-size:18px;
+    line-height: 24px;
+    padding-top: 10px;
+    padding-left:400px;
+}
+.texts button{
+    margin-top: 20px;
+    /* border: 3px solid red; */
+    width: 251px;
+    height: 50px;
+    border-radius: 32px;
+    font-size: 18px;
+    line-height: 24px;
+    margin-left: 420px;
+    color:#efe2e2;
+    background-color: #4262FF;
+}
